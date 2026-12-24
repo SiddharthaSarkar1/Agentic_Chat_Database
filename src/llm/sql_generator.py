@@ -3,8 +3,8 @@ from pathlib import Path
 from dotenv import load_dotenv
 from pydantic import BaseModel, Field
 
-from model import llm, llm_local
-from prompts import GENERATE_SYSTEM_PROMPT, REPAIR_SYSTEM_PROMPT
+from src.llm.model import llm, llm_local
+from src.llm.prompts import GENERATE_SYSTEM_PROMPT, REPAIR_SYSTEM_PROMPT
 
 BASE_DIR = Path(__file__).resolve().parents[2]
 
