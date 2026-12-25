@@ -7,7 +7,6 @@ BASE_DIR = Path(__file__).resolve().parents[2]
 
 DB_PATH = BASE_DIR / "data" / "ecommerce.db"
 
-
 def get_database_schema(db_path: Path = DB_PATH) -> list[dict]:
     """Retrieve table, column and foreign key metadata."""
 
